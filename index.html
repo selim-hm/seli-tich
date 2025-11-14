@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seli-Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+
+  <div id="transition-overlay" class="overlay"></div>
+
+  <nav id="navbar" class="container">
+    <div class="nav-content-wrapper">
+      <div class="logo">
+        <h1 class="gradient-text">Seli-Tech</h1>
+      </div>
+
+      <div class="nav-right-side">
+        <button id="lang-toggle-button" class="lang-toggle-btn">
+          <span id="lang-text">EN</span> <i class="fas fa-globe"></i>
+        </button>
+
+        <ul class="desktop-only nav-links-list">
+          <li><a href="#home" class="nav-link active" data-en="Home">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link" data-en="About">من نحن</a></li>
+          <li><a href="#services" class="nav-link" data-en="Services">الخدمات</a></li>
+          <li><a href="#contact" class="nav-link" data-en="Contact">تواصل</a></li>
+        </ul>
+        <button id="mobile-menu-button" class="mobile-only">
+          <div id="line1" class="line"></div>
+          <div id="line2" class="line"></div>
+          <div id="line3" class="line"></div>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-only">
+    <a href="#home" class="mobile-nav-link" data-en="Home">الرئيسية</a>
+    <a href="#about" class="mobile-nav-link" data-en="About">من نحن</a>
+    <a href="#services" class="mobile-nav-link" data-en="Services">الخدمات</a>
+    <a href="#contact" class="mobile-nav-link" data-en="Contact">تواصل</a>
+  </div>
+
+  <section id="home">
+    <div class="container">
+      <h1 class="text-6xl gradient-text" data-en="Welcome to Seli-Tech">مرحباً بك في Seli-Tech</h1>
+      <p data-en="Modern design and a unique navigation experience for your website.">تصميم عصري وتجربة تنقل مميزة
+        لموقعك.</p>
+      <a href="#services" class="btn btn-primary" data-en="Start Now">ابدأ الآن</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="gradient-text" data-en="Our Story - Seli-Tich">قصتنا - Seli-Tich</h2>
+      <p
+        data-en="Seli-Tich is more than just a development company; it's the vision of Eng. Mohamed Maher Selim, a specialist dedicated to building digital landmarks. We fuse cutting-edge web technologies with creative design to deliver bespoke, high-performance websites that truly reflect your ambition. We don't just create sites; we engineer success.">
+        Seli-Tich ليست مجرد شركة تطوير؛ بل هي الرؤية الرقمية للمهندس محمد ماهر سليم، المتخصص في تحويل الأفكار إلى مواقع
+        إلكترونية فريدة عالية الأداء. نجمع بين أحدث تقنيات الويب والتصميم العصري، لنقدم لك موقعاً لا يُبهر فقط، بل يعمل
+        كأداة قوية لتحقيق أهدافك. معنا، موقعك هو استثمار في المستقبل.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container grid sm:grid-cols-2 md:grid-cols-3">
+      <div class="card">
+        <h3 data-en="Website Design">تصميم مواقع</h3>
+        <p data-en="Modern and responsive designs suitable for all devices.">تصاميم عصرية ومتجاوبة تناسب جميع الأجهزة.
+        </p>
+      </div>
+      <div class="card">
+        <h3 data-en="Web Development">تطوير ويب</h3>
+        <p data-en="Professional website programming using the latest technologies.">برمجة مواقع احترافية باستخدام أحدث
+          التقنيات.</p>
+      </div>
+      <div class="card">
+        <h3 data-en="Performance Optimization">تحسين الأداء</h3>
+        <p data-en="Increase website speed and improve user experience.">زيادة سرعة الموقع وتحسين تجربة المستخدم.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="container">
+      <h2 class="gradient-text" data-en="Contact Us">تواصل معنا</h2>
+      
+      <h3 class="qqqqq"  data-en=""> </h3>
+    <form id="contact-form">
+      <input type="hidden" name="_subject" value="رسالة جديدة من موقع Seli-Tech">
+
+      <div id="form-message" style="margin-bottom: 1.5rem; text-align: center; color: var(--secondary); font-weight: 500; font-size: 1.1rem;"></div>
+      
+      <div class="form-group">
+        <label class="form-label" data-en="Name">الاسم</label>
+        <input type="text" class="form-input" name="name" placeholder="اكتب اسمك هنا" data-en-placeholder="Enter your name here" required/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-en="Email">البريد الإلكتروني</label>
+        <input type="email" class="form-input" name="email" placeholder="اكتب بريدك هنا" data-en-placeholder="Enter your email here" required/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-en="Message">رسالتك</label>
+        <textarea class="form-input" name="message" placeholder="اكتب رسالتك هنا" data-en-placeholder="Write your message here" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary contact-btn" data-en="Send">إرسال</button>
+    </form>
+  </div>
+</section>
+
+  <footer>
+    <div class="container">
+      <p data-en="© 2025 Seli-Tech - All rights reserved">©  Seli-Tech - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
